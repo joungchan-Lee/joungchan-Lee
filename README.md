@@ -19,9 +19,9 @@ I have been evolving a single autonomous driving stack (GPS path tracking + LiDA
 | Area | Experience |
 |---|---|
 | Planning | Extended a DWA-based real-time obstacle avoidance planner (drivable corridor filter, speed-adaptive trajectories, speed-dependent E-stop) |
-| Control | Pure Pursuit path tracking, per-section speed and steering tuning, hill-hold stop control |
+| Control | Pure Pursuit path tracking, speed-adaptive Pure Pursuit (look-ahead and steering limit scaled by speed), per-section speed and steering tuning, hill-hold stop control |
 | Perception | 2D/3D LiDAR point cloud clustering, YOLO traffic light and sign detection, camera lane detection |
-| Localization | RTK-GNSS setup (u-blox, NTRIP), experiments on positioning errors, LiDAR-based driving in GPS-denied zones |
+| Localization | RTK-GNSS setup (u-blox, NTRIP), GPS·IMU Kalman filter fusion with dead reckoning when GPS is unstable, experiments on positioning errors, LiDAR-based driving in GPS-denied zones |
 | Parking | T-parking state machine with 2D LiDAR feedback |
 | Simulation | MORAI simulator integration (UDP, rosbridge) |
 
