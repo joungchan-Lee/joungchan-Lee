@@ -34,10 +34,10 @@ I have been evolving a single autonomous driving stack (GPS path tracking + LiDA
 ## 📂 Featured Projects
 | Project | Summary |
 |---|---|
-| [MANIAC: One Year of Autonomous Driving](#) | A logic-and-operations portfolio showing what improved at each competition |
-| 2026 미래형 이동수단 자작 경진대회 (1st) | Simple, robust driving under a heat wave and a 2D-LiDAR-only rule; LiDAR-based T-parking |
-| 국제대학생 EV 자율주행 경진대회 (3rd) | DWA upgrades for a 6-car simultaneous race; handling GPS positioning failures on site |
-| 2026 대학생 AI·S/W 모빌리티 경진대회 (MORAI) | LiDAR driving in GPS-denied tunnels; a retrospective on over-conservative design |
+| [MANIAC: One Year of Autonomous Driving](https://github.com/joungchan-Lee/maniac-autonomous-driving) | A logic-and-operations portfolio showing what improved at each competition |
+| [2026 미래형 이동수단 자작 경진대회 (1st)](https://github.com/joungchan-Lee/maniac-autonomous-driving/tree/main/03_future_mobility_2026) | Simple, robust driving under a heat wave and a 2D-LiDAR-only rule; LiDAR-based T-parking |
+| [국제대학생 EV 자율주행 경진대회 (3rd)](https://github.com/joungchan-Lee/maniac-autonomous-driving/tree/main/02_jeju_ev_2026) | DWA upgrades for a 6-car simultaneous race; handling GPS positioning failures on site |
+| [2026 대학생 AI·S/W 모빌리티 경진대회 (MORAI)](https://github.com/joungchan-Lee/maniac-autonomous-driving/tree/main/05_morai_2026) | LiDAR driving in GPS-denied tunnels; a retrospective on over-conservative design |
 
 ## 💡 How I Work
 - **The environment drives the design** — I re-chose sensors and algorithms for indoor tracks, heat waves, and simulators.
