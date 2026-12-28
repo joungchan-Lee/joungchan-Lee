@@ -1,4 +1,4 @@
-# Hi, I'm LEE JOUNGCHAN 👋
+# Hi, I'm LEE JOUNGCHAN 
 
 **An automotive engineering student who builds autonomous driving systems that actually make it to the finish line on real vehicles.**
 I study Future Automotive Engineering at Yeungnam University and led the autonomous driving club **MANIAC** as president in 2026. Over 16 months, I competed in 8 autonomous driving competitions.
